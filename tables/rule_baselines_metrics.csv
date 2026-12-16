@@ -1,0 +1,5 @@
+Выборка,Метод,F1-macro (целевая),Exact Match Accuracy,Exact Match (на != NONE),Binary F1-macro (NONE/Цена),Число классов |Y_true and Y_pred|
+Val,1. Always NONE (константа),0.0012,0.6509,0.0,0.3943,678
+Val,2. Simple Rules (Regex Max Price),0.5756,0.757,0.8623,0.7966,926
+Train,1. Always NONE (константа),0.0004,0.659,0.0,0.3972,2138
+Train,2. Simple Rules (Regex Max Price),0.5206,0.72,0.8442,0.7657,2970

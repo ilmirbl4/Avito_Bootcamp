@@ -1,0 +1,13 @@
+Выборка,Категория (vertical),Количество,"Доля выборки, %","Доля с ценой (!= NONE), %"
+Train,Transport,5990,30.14,49.38
+Train,Goods,4974,25.03,38.62
+Train,Realty,4556,22.92,29.39
+Train,Services,4356,21.92,12.86
+Val,Transport,1433,39.57,51.99
+Val,Goods,908,25.08,34.69
+Val,Realty,687,18.97,22.85
+Val,Services,593,16.38,7.93
+Test,Transport,1298,38.76,
+Test,Goods,911,27.2,
+Test,Realty,580,17.32,
+Test,Services,560,16.72,
